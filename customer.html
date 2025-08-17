@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support - RADI-5</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">RADI-5</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="cart.html">CART</a></li>
+                    <li><a href="customer.html">SUPPORT</a></li>
+                </ul>
+            </div>
+            <div class="user-controls">
+                <div class="search">
+                    <input class="srch" type="search" placeholder="Search products...">
+                    <button class="btn">Search</button>
+                </div>
+                <div class="user-section" id="userSection">
+                    <a href="login.html" id="loginLink" class="login-icon">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                    <span id="userGreeting"></span>
+                    <button id="logoutBtn" class="logout-btn">
+                        <i class="bi bi-box-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    <div class="support-container">
+        <div class="support-hero">
+            <h1>How Can We Help You?</h1>
+            <div class="search-support">
+                <input type="text" placeholder="Search help articles...">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+
+        <div class="support-content">
+            <div class="support-categories">
+                <div class="category-card">
+                    <i class="bi bi-question-circle"></i>
+                    <h3>FAQs</h3>
+                    <p>Find answers to common questions about our products and services</p>
+                    <a href="#faqs" class="btn">View FAQs</a>
+                </div>
+                <div class="category-card">
+                    <i class="bi bi-headset"></i>
+                    <h3>Contact Us</h3>
+                    <p>Reach out to our customer support team for personalized assistance</p>
+                    <a href="#contact" class="btn">Contact Options</a>
+                </div>
+                <div class="category-card">
+                    <i class="bi bi-box-seam"></i>
+                    <h3>Order & Shipping</h3>
+                    <p>Track your order or learn about our shipping policies</p>
+                    <a href="#shipping" class="btn">Shipping Info</a>
+                </div>
+                <div class="category-card">
+                    <i class="bi bi-arrow-left-right"></i>
+                    <h3>Returns & Exchanges</h3>
+                    <p>Learn about our return policy and how to initiate a return</p>
+                    <a href="#returns" class="btn">Return Policy</a>
+                </div>
+            </div>
+
+            <div class="support-sections">
+                <section id="faqs" class="support-section">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                What is the warranty on RADI-5 bulbs?
+                                <i class="bi bi-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>All RADI-5 bulbs come with a 5-year limited warranty against manufacturing defects. The warranty covers replacement of the bulb if it fails under normal use during the warranty period. Proof of purchase is required for warranty claims.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How do I know which bulb is right for my fixture?
+                                <i class="bi bi-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Our bulbs are clearly labeled with their base type (E26, E12, GU10, etc.) and wattage equivalents. Check your fixture for any maximum wattage restrictions and ensure you're matching the base type. For specific recommendations, you can contact our lighting experts.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                Are RADI-5 bulbs dimmable?
+                                <i class="bi bi-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Most of our LED bulbs are dimmable, but always check the product specifications before purchasing. Dimmable bulbs work with most standard dimmer switches, but for optimal performance, we recommend using compatible dimmers listed in the product manual.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                How do I set up my smart bulb?
+                                <i class="bi bi-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Setup is easy! First, install the bulb in your fixture. Then download the RADI-5 Smart Home app (available for iOS and Android). Follow the in-app instructions to connect your bulb to your home WiFi network. Make sure your phone is connected to the same WiFi network during setup.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contact" class="support-section">
+                    <h2>Contact Our Support Team</h2>
+                    <div class="contact-options">
+                        <div class="contact-method">
+                            <i class="bi bi-telephone"></i>
+                            <h3>Phone Support</h3>
+                            <p>Available 24/7</p>
+                            <p><strong>+1 (800) 555-1234</strong></p>
+                            <p>International: +1 (555) 123-4567</p>
+                        </div>
+                        <div class="contact-method">
+                            <i class="bi bi-envelope"></i>
+                            <h3>Email Us</h3>
+                            <p>Typically responds within 24 hours</p>
+                            <p><strong>support@radi5.com</strong></p>
+                            <p>For order inquiries: orders@radi5.com</p>
+                        </div>
+                        <div class="contact-method">
+                            <i class="bi bi-chat-left-text"></i>
+                            <h3>Live Chat</h3>
+                            <p>Available Mon-Fri, 8AM-8PM EST</p>
+                            <button class="btn start-chat">Start Chat</button>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="order">Order Inquiry</option>
+                                    <option value="product">Product Question</option>
+                                    <option value="return">Return/Exchange</option>
+                                    <option value="technical">Technical Support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                </section>
+
+                <section id="shipping" class="support-section">
+                    <h2>Shipping Information</h2>
+                    <div class="shipping-info">
+                        <h3>Delivery Options</h3>
+                        <div class="shipping-option">
+                            <h4>Standard Shipping</h4>
+                            <p>3-5 business days - $5.99</p>
+                            <p>Free on orders over $50</p>
+                        </div>
+                        <div class="shipping-option">
+                            <h4>Express Shipping</h4>
+                            <p>1-2 business days - $12.99</p>
+                            <p>Free on orders over $100</p>
+                        </div>
+                        <div class="shipping-option">
+                            <h4>International Shipping</h4>
+                            <p>7-14 business days - Rates vary by destination</p>
+                            <p>Customs fees may apply</p>
+                        </div>
+                        
+                        <h3>Order Tracking</h3>
+                        <p>Once your order ships, you'll receive a confirmation email with tracking information. You can track your package using the link provided or by entering your order number on our <a href="#">Order Status</a> page.</p>
+                        
+                        <h3>Shipping Restrictions</h3>
+                        <p>We currently ship to all 50 U.S. states and over 50 countries worldwide. Some remote locations may have additional shipping fees or longer delivery times.</p>
+                    </div>
+                </section>
+
+                <section id="returns" class="support-section">
+                    <h2>Returns & Exchanges</h2>
+                    <div class="return-policy">
+                        <h3>Our Return Policy</h3>
+                        <p>We want you to be completely satisfied with your RADI-5 purchase. If for any reason you're not happy with your bulbs, you may return them within 30 days of receipt for a full refund or exchange.</p>
+                        
+                        <div class="policy-details">
+                            <div class="policy-item">
+                                <i class="bi bi-clock"></i>
+                                <h4>30-Day Returns</h4>
+                                <p>Return within 30 days for a full refund</p>
+                            </div>
+                            <div class="policy-item">
+                                <i class="bi bi-arrow-repeat"></i>
+                                <h4>Free Exchanges</h4>
+                                <p>We'll cover return shipping for exchanges</p>
+                            </div>
+                            <div class="policy-item">
+                                <i class="bi bi-box-seam"></i>
+                                <h4>Original Packaging</h4>
+                                <p>Items must be in original condition with packaging</p>
+                            </div>
+                        </div>
+                        
+                        <h3>How to Return an Item</h3>
+                        <ol class="return-steps">
+                            <li>Contact our support team to initiate your return</li>
+                            <li>Pack the item securely in its original packaging</li>
+                            <li>Include the original invoice or packing slip</li>
+                            <li>Ship to the address provided by our support team</li>
+                        </ol>
+                        
+                        <div class="return-notice">
+                            <i class="bi bi-exclamation-triangle"></i>
+                            <p>Note: For your protection, we recommend using a trackable shipping method. RADI-5 is not responsible for lost return shipments.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+  
+    <footer id="customer-support">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Customer Support</h3>
+                <ul>
+                    <li><a href="#"><i class="bi bi-headset"></i> 24/7 Help Center</a></li>
+                    <li><a href="#"><i class="bi bi-truck"></i> Order Tracking</a></li>
+                    <li><a href="#"><i class="bi bi-arrow-left-right"></i> Returns & Refunds</a></li>
+                    <li><a href="#"><i class="bi bi-book"></i> Product Guides</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="bi bi-envelope"></i> support@radi5.com</p>
+                <p><i class="bi bi-telephone"></i> +1 (800) 555-1234</p>
+                <p><i class="bi bi-geo-alt"></i> 123 Light Street, Bulb City</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 RADI-5. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="customer.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

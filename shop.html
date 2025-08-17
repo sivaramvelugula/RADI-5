@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - RADI-5 Premium Bulbs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">RADI-5</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="cart.html">CART</a></li>
+                    <li><a href="customer.html">SUPPORT</a></li>
+                </ul>
+            </div>
+            <div class="user-controls">
+                <div class="search">
+                    <input class="srch" type="search" placeholder="Search products...">
+                    <button class="btn">Search</button>
+                </div>
+                <div class="user-section" id="userSection">
+                    <a href="login.html" id="loginLink" class="login-icon">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                    <span id="userGreeting"></span>
+                    <button id="logoutBtn" class="logout-btn">
+                        <i class="bi bi-box-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    <div class="shop-container">
+        <div class="shop-header">
+            <h1>Our Premium Bulb Collection</h1>
+            <div class="shop-controls">
+                <div class="filter-section">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="led">LED Bulbs</option>
+                        <option value="smart">Smart Bulbs</option>
+                        <option value="halogen">Halogen</option>
+                        <option value="decorative">Decorative</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="0-10">Under Rs.100</option>
+                        <option value="10-20">Rs.100 -Rs.200</option>
+                        <option value="20-50">Rs.200 -Rs.300</option>
+                        <option value="50+">Over Rs.300</option>
+                    </select>
+                </div>
+                <div class="sort-section">
+                    <span>Sort by:</span>
+                    <select id="sortBy">
+                        <option value="popular">Most Popular</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be loaded via API -->
+            <div class="loader">
+                <div class="spinner"></div>
+                <p>Loading our premium bulbs...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-product-details">
+                <div class="modal-product-images">
+                    <div class="main-image">
+                        <img id="modalMainImage" src="" alt="Product Image">
+                    </div>
+                    <div class="thumbnail-container" id="thumbnailContainer"></div>
+                </div>
+                <div class="modal-product-info">
+                    <h2 id="modalProductTitle"></h2>
+                    <div class="price-rating">
+                        <span class="price" id="modalProductPrice"></span>
+                        <div class="rating" id="modalProductRating"></div>
+                        <span class="review-count" id="modalReviewCount"></span>
+                    </div>
+                    <p class="description" id="modalProductDescription"></p>
+                    
+                    <div class="product-specs">
+                        <h3>Specifications</h3>
+                        <ul id="modalProductSpecs"></ul>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn minus">-</button>
+                            <input type="number" id="quantity" value="1" min="1">
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="btn add-to-cart-btn">Add to Cart</button>
+                        <button class="btn buy-now-btn">Buy Now</button>
+                        <button class="btn like-btn"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-reviews">
+                <h3>Customer Reviews</h3>
+                <div class="reviews-container" id="reviewsContainer"></div>
+                <div class="add-review">
+                    <h4>Write a Review</h4>
+                    <div class="rating-input">
+                        <span>Your Rating:</span>
+                        <div class="stars">
+                            <i class="bi bi-star" data-rating="1"></i>
+                            <i class="bi bi-star" data-rating="2"></i>
+                            <i class="bi bi-star" data-rating="3"></i>
+                            <i class="bi bi-star" data-rating="4"></i>
+                            <i class="bi bi-star" data-rating="5"></i>
+                        </div>
+                    </div>
+                    <textarea placeholder="Share your experience with this product..."></textarea>
+                    <button class="btn submit-review">Submit Review</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <!-- Same footer as index.html -->
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
